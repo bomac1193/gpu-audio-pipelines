@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.env
+*.wav
+*.mp3
+*.flac
